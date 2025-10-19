@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <div class="all">
+  <div class="up">
+    <div class="box"></div>
+    <div class="box"></div>
+  </div>
+  <div class="down">
+    <div class="box"></div>
+    <div class="box"></div>
+  </div>
+</div>
+<style>
+  *{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    background: #62374e;
+  }
+  .all{
+    display:flex;
+    flex-direction:column;
+    justify-items:space-between;
+    height:100%;
+    position:relative;
+    top:50px;
+  }
+  .up{
+    height: 50%;
+    display:flex;
+    justify-content:space-around;
+    gap:95px;
+  }
+  .down{
+    height:50%;
+    display:flex;
+    justify-content:space-around;
+    gap:95px;
+  }
+  .box {
+    width: 50px;
+    height: 50px;
+    background: #fdc57b;
+  }
+</style> 
+</body>
+</html>
